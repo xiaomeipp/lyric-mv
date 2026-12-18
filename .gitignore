@@ -2,6 +2,7 @@
 mv_build/
 preview/
 *.mp4
+!assets/*.mp4
 *.mov
 *.mkv
 *.m4a

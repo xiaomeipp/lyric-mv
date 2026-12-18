@@ -6,6 +6,18 @@ English | [简体中文](./README.zh-CN.md)
 
 ---
 
+## Demo Clips
+
+> Rendered natively at **4K (`3840×2160` @ 30 fps)** using the `electric_blue` theme and lossless accompaniment audio (downscaled below for fast README preview; click any MP4 link to watch/download with audio).
+
+| Segment | Inline Preview | Highlights & Audio Clip |
+| :--- | :---: | :--- |
+| **Intro Title → Verse 1** | ![Intro to Verse 1](./assets/demo_intro_verse.gif) | 3D wireframe `intro_title` transitioning into kinetic `black_pop`, `alt_ribbon`, `dark_hold`, and `alt_spin_out` lyric cuts.<br>[🎬 Watch / Download 720p MP4 (1.5 MB)](./assets/demo_intro_verse.mp4) |
+| **Chorus Multi-Motif Combo** | ![Chorus Combo](./assets/demo_chorus.gif) | High-energy rapid motif switches synced to chorus beats (`black_pop` → `alt_ribbon` → `dark_echo` → `alt_stack` → `minimal_ribbon`).<br>[🎬 Watch / Download 720p MP4 (1.5 MB)](./assets/demo_chorus.mp4) |
+| **36-Band Interlude → Verse 2** | ![36-Band Interlude](./assets/demo_interlude.gif) | Real 36-band 72-bar circular DFT audio visualizer (`interlude_stage`), sweeping ribbon, 4-beat countdown cues, and seamless drop into Verse 2.<br>[🎬 Watch / Download 720p MP4 (2.3 MB)](./assets/demo_interlude.mp4) |
+
+---
+
 ## Features
 
 - **Zero Watermarks & Native 4K Vector Canvas**: Renders sharp `3840×2160` (16:9 landscape) or `2160×3840` (9:16 portrait) frames directly via HTML5 Canvas + Headless Chrome — never re-upscaling blurry footage.

@@ -6,6 +6,18 @@
 
 ---
 
+## 示例片段预览
+
+> 以下片段截取自基于本技能生成的 **4K 原生矢量伴奏 MV**（主题：`electric_blue`，为方便 GitHub 页面快速预览已压缩为 GIF 动图；点击对应链接可查看/下载带伴奏音轨的 720p MP4 片段）。
+
+| 片段 | 动图预览 | 效果说明与音频视频 |
+| :--- | :---: | :--- |
+| **片头标题 → 主歌 1** | ![片头转场到主歌](./assets/demo_intro_verse.gif) | 3D 线框标题过渡（`intro_title`）无缝衔接高对比快切卡点歌词（`black_pop`、`alt_ribbon`、`dark_hold`、`alt_spin_out`）。<br>[🎬 查看 / 下载带伴奏音轨的 720p MP4（1.5 MB）](./assets/demo_intro_verse.mp4) |
+| **副歌高燃多镜头连切** | ![副歌快切组合](./assets/demo_chorus.gif) | 随副歌鼓点自动切换多种动效模板（`black_pop` → `alt_ribbon` → `dark_echo` → `alt_stack` → `minimal_ribbon`）。<br>[🎬 查看 / 下载带伴奏音轨的 720p MP4（1.5 MB）](./assets/demo_chorus.mp4) |
+| **36 频段间奏频谱 → 主歌 2** | ![间奏36频段环形频谱](./assets/demo_interlude.gif) | 真实 36 频段 72 柱环形音频频谱（`interlude_stage`）、掠过丝带、进歌前 4 拍倒计时提示点与主歌衔接。<br>[🎬 查看 / 下载带伴奏音轨的 720p MP4（2.3 MB）](./assets/demo_interlude.mp4) |
+
+---
+
 ## 核心特性
 
 - **无水印原生 4K 矢量渲染**：通过 HTML5 Canvas + Headless Chrome 直接渲染原生 `3840×2160`（横屏 16:9）或 `2160×3840`（竖屏 9:16）帧画面，拒绝低清画面放大与模糊水印。
